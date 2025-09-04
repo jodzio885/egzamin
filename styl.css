@@ -1,0 +1,41 @@
+.container {
+    display: flex;
+    color: white;
+}
+footer, header{
+    background-color: #824555;
+    font-family: Georgia;
+    text-align: center;
+    padding: 20px ;
+}
+
+.left {
+    width: 30%;
+    height: 350px;
+    background-color: #A26470;
+}
+main{
+    width: 30%;
+    height: 350px;
+    background-color:#824555;
+}
+.right{
+    background-color: #A26470;
+    width: 40%;
+    height: 350px;
+    overflow: auto;
+}
+img{
+    float: right;
+    width: 50px;
+}
+table, p, .definicja{
+    margin: 10px;
+}
+.definicja{
+    padding: 10px;
+}
+th, td {
+    border: 3px solid #824555;
+    padding: 5px;
+}
